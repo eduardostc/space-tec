@@ -1,0 +1,25 @@
+# Node / Frontend
+frontend/node_modules/
+frontend/.pnp/
+frontend/.pnp.js
+frontend/dist/
+frontend/local_history/
+
+# Python / Backend (caso use venv local)
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/.venv/
+backend/venv/
+backend/env/
+
+# Arquivos de configuração local / Segurança
+.env
+*.env
+backend/.env
+frontend/.env
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
